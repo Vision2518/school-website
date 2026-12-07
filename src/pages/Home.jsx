@@ -3,7 +3,7 @@ import Footer from "../components/Footer"
 import SchoolAtGlance from "../components/SchoolAtGlance";
 import PrincipalWelcome from "../components/PrincipalWelcome";
 import AcademicJourney from "../components/AcademicJourney";
-import BeyondClassroom from "../components/BeyondClassRoom";
+import BeyondClassroom from "../components/BeyondClassroom";
 import WhyChooseUs from "../components/WhyChooseUs";
 import Testimonials from "../components/Testimonials";
 import AdmissionCTA from "../components/AdmissionCTA"
