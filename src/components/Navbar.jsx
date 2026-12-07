@@ -1,92 +1,109 @@
+
 import { useState } from "react";
-import { Menu, X, GraduationCap } from "lucide-react";
+import { NavLink, Link } from "react-router-dom";
+import { Menu, X, GraduationCap, ChevronDown } from "lucide-react";
 
 const Navbar = () => {
   const [open, setOpen] = useState(false);
 
   const links = [
-    "Home",
-    "About",
-    "Academics",
-    "Facilities",
-    "Events",
-    "Contact",
+    { name: "Home", path: "/" },
+    { name: "About", path: "/about" },
+    { name: "Academics", path: "/academics" },
+    { name: "Facilities", path: "/facilities" },
+    { name: "Teachers", path: "/teachers" },
+    { name: "Events", path: "/events" },
+    { name: "Contact", path: "/contact" },
   ];
 
   return (
-    <nav className="sticky top-0 z-50 bg-white shadow-sm">
-      <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <header className="sticky top-0 z-50 bg-[#F7F5EF]/95 backdrop-blur-md border-b border-[#142C45]/10">
+      <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
 
         {/* Logo */}
-        <a href="#home" className="flex items-center gap-3">
-          <div className="bg-blue-900 text-white p-2 rounded-xl">
-            <GraduationCap size={28} />
+        <Link to="/" className="flex items-center gap-3">
+          <div className="bg-[#142C45] text-[#C5A46D] p-2.5 rounded-lg">
+            <GraduationCap size={29} />
           </div>
 
           <div>
-            <h1 className="text-xl font-bold text-blue-950">
-              Evergreen
+            <h1 className="text-xl font-bold text-[#142C45] tracking-wide">
+              EVERGREEN
             </h1>
-            <p className="text-xs tracking-widest text-gray-500">
+            <p className="text-[10px] tracking-[4px] text-[#A78956]">
               ACADEMY
             </p>
           </div>
-        </a>
+        </Link>
 
-        {/* Desktop Links */}
-        <div className="hidden lg:flex items-center gap-8">
+        {/* Desktop Navigation */}
+        <nav className="hidden xl:flex items-center gap-7">
           {links.map((link) => (
-            <a
-              key={link}
-              href={`#${link.toLowerCase()}`}
-              className="text-gray-600 font-medium hover:text-blue-900 transition"
+            <NavLink
+              key={link.path}
+              to={link.path}
+              end={link.path === "/"}
+              className={({ isActive }) =>
+                `text-sm font-medium transition ${
+                  isActive
+                    ? "text-[#A78956]"
+                    : "text-[#142C45] hover:text-[#A78956]"
+                }`
+              }
             >
-              {link}
-            </a>
+              {link.name}
+            </NavLink>
           ))}
-        </div>
+        </nav>
 
-        {/* Admission Button */}
-        <a
-          href="#admission"
-          className="hidden lg:block bg-blue-900 text-white px-6 py-3 rounded-full font-semibold hover:bg-blue-800 transition"
+        {/* Admission CTA */}
+        <Link
+          to="/admissions"
+          className="hidden xl:flex items-center gap-2 bg-[#142C45] text-white px-6 py-3 rounded-md text-sm font-semibold hover:bg-[#A78956] transition duration-300"
         >
-          Apply Now →
-        </a>
+          Apply for Admission
+          <ChevronDown size={16} />
+        </Link>
 
-        {/* Mobile Toggle */}
+        {/* Mobile Button */}
         <button
           onClick={() => setOpen(!open)}
-          className="lg:hidden text-blue-950"
+          className="xl:hidden text-[#142C45]"
+          aria-label="Toggle navigation"
         >
           {open ? <X size={28} /> : <Menu size={28} />}
         </button>
       </div>
 
-      {/* Mobile Menu */}
+      {/* Mobile Navigation */}
       {open && (
-        <div className="lg:hidden px-6 pb-6 flex flex-col gap-5">
+        <nav className="xl:hidden bg-[#F7F5EF] border-t border-gray-200 px-6 py-5 flex flex-col gap-5">
           {links.map((link) => (
-            <a
-              key={link}
-              href={`#${link.toLowerCase()}`}
+            <NavLink
+              key={link.path}
+              to={link.path}
+              end={link.path === "/"}
               onClick={() => setOpen(false)}
-              className="text-gray-700 font-medium"
+              className={({ isActive }) =>
+                `font-medium ${
+                  isActive ? "text-[#A78956]" : "text-[#142C45]"
+                }`
+              }
             >
-              {link}
-            </a>
+              {link.name}
+            </NavLink>
           ))}
 
-          <a
-            href="#admission"
+          <Link
+            to="/admissions"
             onClick={() => setOpen(false)}
-            className="bg-blue-900 text-white text-center py-3 rounded-full"
+            className="bg-[#142C45] text-white text-center py-3 rounded-md"
           >
-            Apply Now
-          </a>
-        </div>
+            Apply for Admission
+          </Link>
+        </nav>
       )}
-    </nav>
+    </header>
   );
 };
 
