@@ -1,148 +1,60 @@
-
-import { ArrowRight, Play, Sparkles } from "lucide-react";
 import { Link } from "react-router-dom";
-import { motion } from "framer-motion";
+
+const focusRing =
+  "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#142C45]";
 
 const Hero = () => {
   return (
-    <section className="bg-[#F7F5EF] overflow-hidden">
-      <div className="max-w-7xl mx-auto px-6 pt-12 lg:pt-20 pb-20 lg:pb-28">
+    <section className="overflow-hidden bg-[#F7F5EF] text-[#142C45]">
+      {/* Move this font import to index.html or your global CSS if you prefer */}
+      <style>{`@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500&display=swap');`}</style>
 
-        <div className="grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+      <div className="mx-auto grid max-w-[1280px] items-center gap-12 px-5 py-12 sm:px-10 lg:grid-cols-12 lg:gap-16 lg:px-16 lg:py-24">
+        <div className="lg:col-span-5">
+          <h1 className="font-serif text-5xl leading-[1.1] tracking-[-0.02em] sm:text-6xl">
+            Your child is more than a report card.
+          </h1>
 
-          {/* Content */}
-          <motion.div
-            initial={{ opacity: 0, x: -30 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8 }}
-            className="lg:col-span-6 relative z-10"
-          >
-            <div className="flex items-center gap-3 mb-8">
-              <span className="w-10 h-px bg-[#A78956]" />
-              <p className="uppercase tracking-[4px] text-xs font-semibold text-[#A78956]">
-                A legacy of excellence
-              </p>
-            </div>
+          <p className="mt-7 max-w-md text-lg leading-8 text-[#4F4A43]">
+            At Evergreen Academy, we want children to ask questions, look out
+            for one another and work out what they’re good at. Marks matter.
+            So does the person earning them.
+          </p>
 
-            <h1 className="text-5xl sm:text-6xl lg:text-7xl xl:text-[82px] leading-[1.08] tracking-tight text-[#142C45] font-serif">
-              Where
-              <br />
-              <span className="italic text-[#A78956]">
-                curious
-              </span>
-              <br />
-              minds grow.
-            </h1>
+          <div className="mt-9 flex flex-wrap items-center gap-x-7 gap-y-4">
+            <Link
+              to="/admissions"
+              className={`rounded-full bg-[#142C45] px-7 py-3.5 font-medium text-white transition-colors hover:bg-[#244767] ${focusRing}`}
+            >
+              Ask us about admissions
+            </Link>
 
-            <p className="mt-7 max-w-lg text-gray-600 text-base sm:text-lg leading-8">
-              Rooted in strong values and inspired by limitless
-              possibilities, we nurture confident learners,
-              compassionate leaders, and curious minds ready
-              to shape tomorrow.
-            </p>
-
-            <div className="flex flex-wrap gap-4 mt-9">
-              <Link
-                to="/admissions"
-                className="inline-flex items-center gap-4 bg-[#142C45] text-white px-7 py-4 hover:bg-[#A78956] transition duration-300 group"
-              >
-                Explore Admissions
-                <ArrowRight
-                  size={18}
-                  className="group-hover:translate-x-1 transition-transform"
-                />
-              </Link>
-
-              <Link
-                to="/about"
-                className="inline-flex items-center gap-3 text-[#142C45] px-2 sm:px-5 py-4 group"
-              >
-                <span className="border border-[#142C45]/30 rounded-full p-3 group-hover:bg-[#142C45] group-hover:text-white transition">
-                  <Play size={15} />
-                </span>
-                Discover Our School
-              </Link>
-            </div>
-
-            <div className="mt-10 flex items-center gap-4">
-              <div className="flex -space-x-3">
-                <img
-                  src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100"
-                  alt="School community member"
-                  className="w-10 h-10 rounded-full border-2 border-[#F7F5EF] object-cover"
-                />
-                <img
-                  src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100"
-                  alt="School community member"
-                  className="w-10 h-10 rounded-full border-2 border-[#F7F5EF] object-cover"
-                />
-                <img
-                  src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100"
-                  alt="School community member"
-                  className="w-10 h-10 rounded-full border-2 border-[#F7F5EF] object-cover"
-                />
-              </div>
-
-              <p className="text-sm text-gray-500">
-                A community where
-                <span className="block font-medium text-[#142C45]">
-                  every learner belongs.
-                </span>
-              </p>
-            </div>
-          </motion.div>
-
-          {/* Image */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.96 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 1 }}
-            className="lg:col-span-6 relative"
-          >
-            <div className="relative ml-2 sm:ml-8 lg:ml-12">
-
-              <div className="absolute -top-5 -right-5 w-32 h-32 border border-[#A78956]/50" />
-
-              <img
-                src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=90"
-                alt="Students learning collaboratively in a classroom"
-                className="relative w-full h-[420px] sm:h-[550px] lg:h-[600px] object-cover"
-              />
-
-              {/* Philosophy Card */}
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.6, duration: 0.7 }}
-                className="absolute -left-4 sm:-left-10 bottom-8 bg-white p-6 sm:p-8 max-w-[260px] shadow-xl"
-              >
-                <Sparkles
-                  className="text-[#A78956] mb-4"
-                  size={24}
-                />
-
-                <p className="font-serif text-xl leading-snug text-[#142C45]">
-                  Every child is a story waiting to unfold.
-                </p>
-
-                <p className="text-xs uppercase tracking-widest text-gray-400 mt-4">
-                  The Evergreen Philosophy
-                </p>
-              </motion.div>
-
-              {/* Image Label */}
-              <div className="absolute top-7 right-7 text-white">
-                <p className="text-xs tracking-[3px] uppercase">
-                  Learn · Grow · Lead
-                </p>
-              </div>
-
-            </div>
-          </motion.div>
-
+            <Link
+              to="/about"
+              className={`underline decoration-[#A78956] decoration-2 underline-offset-8 hover:text-[#6E5530] ${focusRing}`}
+            >
+              Get to know our school
+            </Link>
+          </div>
         </div>
+
+        {/* A photo print with a handwritten caption */}
+        <figure className="rounded-sm bg-white p-3 pb-5 shadow-[0_18px_45px_-20px_rgba(20,44,69,0.35)] sm:p-4 sm:pb-6 lg:col-span-7 lg:rotate-1">
+          <img
+            src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1600&q=85"
+            alt="Students engaged in a classroom learning activity"
+            className="h-[300px] w-full object-cover sm:h-[440px] lg:h-[500px]"
+          />
+          <figcaption
+            className="mt-4 px-2 text-2xl leading-snug text-[#36506A] sm:text-3xl"
+            style={{ fontFamily: "'Caveat', cursive" }}
+          >
+            Some of the best lessons start with “But why?”
+          </figcaption>
+        </figure>
       </div>
     </section>
   );
 };
+
 export default Hero;

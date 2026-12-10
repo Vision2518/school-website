@@ -1,147 +1,58 @@
-
-import {
-  BookOpen,
-  HeartHandshake,
-  Lightbulb,
-  GraduationCap,
-  ArrowRight,
-} from "lucide-react";
 import { Link } from "react-router-dom";
-import { motion } from "framer-motion";
 
-const reasons = [
+// Replace with the questions families really ask, and check each answer.
+const questions = [
   {
-    icon: BookOpen,
-    title: "Meaningful Learning",
-    description:
-      "We go beyond textbooks to build understanding, curiosity and a genuine love for learning.",
+    question: "Will my child just be memorising the textbook?",
+    answer:
+      "Textbooks are where we start. We want children to explain ideas in their own words, try them out and ask why.",
   },
   {
-    icon: HeartHandshake,
-    title: "Individual Attention",
-    description:
-      "Every child matters. We create a supportive environment where students feel seen, valued and encouraged.",
+    question: "Will anyone notice if my child is struggling?",
+    answer:
+      "That is our job. We want every child to have an adult who notices, listens and talks with you early.",
   },
   {
-    icon: Lightbulb,
-    title: "Learning for Tomorrow",
-    description:
-      "We nurture creativity, critical thinking and practical skills for a changing world.",
+    question: "Will this prepare them for a changing world?",
+    answer:
+      "Nobody knows every job they will face. So we practise things that travel well: thinking clearly, making things and solving problems.",
   },
   {
-    icon: GraduationCap,
-    title: "Character & Values",
-    description:
-      "Respect, responsibility, confidence and compassion are part of the learning journey.",
+    question: "What kind of person will they become here?",
+    answer:
+      "We work on respect, responsibility and kindness in everyday moments, such as owning a mistake or including someone new.",
   },
 ];
 
 const WhyChooseUs = () => {
   return (
-    <section className="bg-white py-20 lg:py-28 overflow-hidden">
-      <div className="max-w-7xl mx-auto px-6">
+    <section className="bg-white py-16 text-[#142C45] lg:py-24">
+      <div className="mx-auto max-w-[760px] px-5 sm:px-10">
+        <h2 className="font-serif text-4xl leading-tight sm:text-5xl">
+          What you might be wondering
+        </h2>
 
-        {/* Heading */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="mb-14"
+        <dl className="mt-12 space-y-10">
+          {questions.map((item) => (
+            <div key={item.question}>
+              <dt className="font-serif text-2xl leading-snug sm:text-3xl">
+                {item.question}
+              </dt>
+              <dd className="mt-3 border-l-2 border-[#A78956] pl-5 text-lg leading-8 text-[#4F4A43]">
+                {item.answer}
+              </dd>
+            </div>
+          ))}
+        </dl>
+
+        <Link
+          to="/about"
+          className="mt-12 inline-block underline decoration-[#A78956] decoration-2 underline-offset-8 hover:text-[#6E5530] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#142C45]"
         >
-          <div className="flex items-center gap-3 mb-6">
-            <span className="w-10 h-px bg-[#A78956]" />
-            <p className="uppercase tracking-[4px] text-xs font-semibold text-[#A78956]">
-              The Evergreen difference
-            </p>
-          </div>
-
-          <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-[#142C45] leading-tight">
-            Why families choose
-            <span className="italic text-[#A78956]"> Evergreen.</span>
-          </h2>
-        </motion.div>
-
-        <div className="grid lg:grid-cols-2 gap-14 lg:gap-20 items-center">
-
-          {/* Image */}
-          <motion.div
-            initial={{ opacity: 0, x: -30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.7 }}
-            className="relative"
-          >
-            <div className="absolute -top-5 -left-5 w-28 h-28 border border-[#A78956]/50" />
-
-            <img
-              src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1100&q=90"
-              alt="Students learning in a supportive classroom"
-              className="relative w-full h-[480px] sm:h-[580px] object-cover"
-            />
-
-            <div className="absolute bottom-7 right-0 sm:-right-6 bg-[#142C45] text-white p-7 max-w-[260px]">
-              <p className="font-serif text-3xl text-[#C5A46D]">
-                Every child.
-              </p>
-              <p className="font-serif text-2xl italic mt-1">
-                Every possibility.
-              </p>
-              <p className="text-white/60 text-xs uppercase tracking-widest mt-4">
-                Our promise to learners
-              </p>
-            </div>
-          </motion.div>
-
-          {/* Reasons */}
-          <div className="space-y-0">
-            {reasons.map((reason, index) => {
-              const Icon = reason.icon;
-
-              return (
-                <motion.div
-                  key={reason.title}
-                  initial={{ opacity: 0, x: 25 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.5, delay: index * 0.12 }}
-                  className="flex gap-5 py-7 border-b border-[#142C45]/15 first:pt-0"
-                >
-                  <div className="shrink-0 w-12 h-12 flex items-center justify-center bg-[#F7F5EF] text-[#A78956]">
-                    <Icon size={23} strokeWidth={1.6} />
-                  </div>
-
-                  <div>
-                    <h3 className="font-serif text-2xl text-[#142C45]">
-                      {reason.title}
-                    </h3>
-
-                    <p className="text-gray-500 text-sm sm:text-base leading-7 mt-2">
-                      {reason.description}
-                    </p>
-                  </div>
-                </motion.div>
-              );
-            })}
-
-            <div className="pt-8">
-              <Link
-                to="/about"
-                className="inline-flex items-center gap-3 text-[#142C45] font-medium group"
-              >
-                Discover what makes us different
-                <ArrowRight
-                  size={18}
-                  className="text-[#A78956] group-hover:translate-x-1 transition-transform"
-                />
-              </Link>
-            </div>
-          </div>
-
-        </div>
+          Read more about how we teach
+        </Link>
       </div>
     </section>
   );
 };
-
 export default WhyChooseUs;
