@@ -40,5 +40,4 @@ const AdmissionsCTA = () => {
     </section>
   );
 };
-
 export default AdmissionsCTA;

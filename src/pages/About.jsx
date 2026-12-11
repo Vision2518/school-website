@@ -1,183 +1,123 @@
 
 import { Link } from "react-router-dom";
-import { ArrowRight, Heart, Lightbulb, ShieldCheck, Users } from "lucide-react";
-import { motion } from "framer-motion";
-
-const values = [
-  {
-    icon: Lightbulb,
-    title: "Curiosity",
-    description:
-      "We encourage students to ask questions, explore ideas, and develop a lifelong love for learning.",
-  },
-  {
-    icon: Heart,
-    title: "Compassion",
-    description:
-      "We nurture empathy, kindness, and respect so students grow into thoughtful members of society.",
-  },
-  {
-    icon: ShieldCheck,
-    title: "Integrity",
-    description:
-      "We inspire honesty, responsibility, and the courage to make principled decisions.",
-  },
-  {
-    icon: Users,
-    title: "Community",
-    description:
-      "We believe meaningful education thrives through strong partnerships between students, families, and teachers.",
-  },
-];
 
 const AboutPage = () => {
   return (
-    <main className="bg-[#F7F5EF]">
-      {/* Page Hero */}
-      <section className="px-6 pb-16 pt-24 md:pb-20 md:pt-32">
-        <div className="mx-auto max-w-7xl">
-          <motion.div
-            initial={{ opacity: 0, y: 25 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7 }}
-            className="max-w-4xl"
-          >
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#A78956]">
-              Discover Evergreen
+    <main className="bg-[#FBFAF6] text-[#1F2A36]">
+
+      {/* Opening */}
+      <section className="mx-auto max-w-[1440px] px-5 pb-12 pt-16 sm:px-10 lg:px-16 lg:pb-20 lg:pt-24">
+        <div className="grid gap-10 lg:grid-cols-12 lg:items-end">
+          <div className="lg:col-span-8">
+            <p className="mb-6 text-xs uppercase tracking-[0.2em] text-[#8A6A35]">
+              A little about us
             </p>
 
-            <h1 className="mt-5 font-serif text-5xl leading-tight text-[#142C45] md:text-7xl">
-              More than a school.
-              <br />
-              <span className="italic text-[#A78956]">
-                A place to become.
-              </span>
+            <h1 className="max-w-4xl font-serif text-5xl leading-[1.1] tracking-tight text-[#142C45] sm:text-6xl lg:text-7xl">
+              A school should feel like a place where you{" "}
+              <span className="italic text-[#8A6A35]">belong.</span>
             </h1>
+          </div>
 
-            <p className="mt-7 max-w-2xl text-lg leading-8 text-gray-600">
-              We believe education is about discovering potential,
-              developing character, and preparing young minds to make
-              a meaningful difference in the world.
+          <div className="lg:col-span-4 lg:pb-2">
+            <p className="max-w-md text-base leading-8 text-[#625D56] sm:text-lg">
+              We want to know each child here: what makes them laugh,
+              what they find hard, and what they could talk about all day.
             </p>
-          </motion.div>
+          </div>
+        </div>
 
-          <div className="mt-14 overflow-hidden rounded-3xl">
-            <img
-              src="https://images.unsplash.com/photo-1560785496-3c9d27877182?auto=format&fit=crop&w=1800&q=85"
-              alt="Students learning together"
-              className="h-[350px] w-full object-cover md:h-[560px]"
-            />
+        {/* Main photograph */}
+        <div className="mt-12 sm:mt-16">
+          <img
+            src="https://images.unsplash.com/photo-1560785496-3c9d27877182?auto=format&fit=crop&w=2000&q=85"
+            alt="Students learning together"
+            className="h-[340px] w-full object-cover sm:h-[480px] lg:h-[620px]"
+          />
+          <div className="mt-3 flex justify-between gap-4 text-xs text-[#81796D]">
+            <span>Everyday life at school</span>
+            <span>Learning, growing, finding your way</span>
           </div>
         </div>
       </section>
 
-      {/* Our Story */}
-      <section className="bg-white px-6 py-24">
-        <div className="mx-auto grid max-w-7xl items-center gap-16 md:grid-cols-2">
+      {/* Our approach */}
+      <section className="border-t border-[#E5DED2]">
+        <div className="mx-auto grid max-w-[1440px] gap-12 px-5 py-16 sm:px-10 lg:grid-cols-12 lg:gap-20 lg:px-16 lg:py-24">
+
+          <div className="lg:col-span-4">
+            <p className="text-xs uppercase tracking-[0.18em] text-[#8A6A35]">
+              What matters to us
+            </p>
+
+            <h2 className="mt-5 max-w-sm font-serif text-3xl leading-snug text-[#142C45] sm:text-4xl">
+              There isn't just one way to learn.
+            </h2>
+          </div>
+
+          <div className="max-w-2xl text-base leading-8 text-[#514D47] lg:col-span-7 lg:col-start-6 sm:text-lg">
+            <p>
+              Some children leap straight in. Others watch for a while first.
+              Both are fine. We want them to try things, get stuck, ask for
+              help and have another go.
+            </p>
+
+            <p className="mt-7">
+              Exams are part of school, and we take them seriously.
+              They are also only part of a life. There is room here for
+              questions that don't have an immediate answer, for ideas
+              that need time, and for learning that happens beyond a page.
+            </p>
+
+            <div className="my-12 border-l-2 border-[#A78956] pl-6 sm:pl-8">
+              <p className="font-serif text-2xl leading-relaxed text-[#142C45] sm:text-3xl">
+                We hope children leave with more than the answers.
+                We hope they know how to keep asking.
+              </p>
+            </div>
+
+            <p>
+              A child who keeps asking “why?” at dinner. One who mentions
+              the classmate who was sitting alone, and says they went over.
+              One who can tell you about a mistake without hiding it.
+            </p>
+
+            <p className="mt-7">
+              We can't build that on our own. It takes parents and teachers
+              talking, in good weeks and hard ones.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Closing invitation */}
+      <section className="bg-[#142C45] text-[#FBFAF6]">
+        <div className="mx-auto flex max-w-[1440px] flex-col justify-between gap-10 px-5 py-14 sm:px-10 lg:flex-row lg:items-end lg:px-16 lg:py-20">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#A78956]">
-              Our Story
+            <p className="text-xs uppercase tracking-[0.2em] text-[#C6A66B]">
+              Come and see for yourself
             </p>
 
-            <h2 className="mt-5 font-serif text-4xl leading-tight text-[#142C45] md:text-5xl">
-              Education that sees the individual in every child.
+            <h2 className="mt-5 max-w-2xl font-serif text-3xl leading-snug sm:text-4xl lg:text-5xl">
+              The best way to understand a school is to spend a little time in it.
             </h2>
           </div>
 
-          <div className="space-y-6 text-base leading-8 text-gray-600">
-            <p>
-              At Evergreen Academy, we see every learner as an individual
-              with unique strengths, interests, and possibilities.
-              Our approach brings meaningful learning together with
-              personal growth and a strong sense of belonging.
-            </p>
+          <div className="flex shrink-0 flex-col items-start gap-5">
+            <Link
+              to="/contact"
+              className="border-b border-[#C6A66B] pb-2 text-sm transition-colors hover:text-[#C6A66B]"
+            >
+              Ask about a visit →
+            </Link>
 
-            <p>
-              We strive to create an environment where students feel
-              encouraged to explore, supported when challenges arise,
-              and inspired to pursue their aspirations with confidence.
-            </p>
-
-            <p>
-              Our school community is built on the belief that the
-              best education prepares children not only for examinations,
-              but for life.
-            </p>
+            <Link
+              to="/admissions"
+              className="text-sm text-white/70 transition-colors hover:text-white"
+            >
+              Find out about admissions
+            </Link>
           </div>
-        </div>
-      </section>
-
-      {/* Philosophy */}
-      <section className="px-6 py-24">
-        <div className="mx-auto max-w-7xl">
-          <div className="mx-auto mb-14 max-w-2xl text-center">
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#A78956]">
-              Our Philosophy
-            </p>
-
-            <h2 className="mt-5 font-serif text-4xl text-[#142C45] md:text-5xl">
-              Growing minds.
-              <br />
-              <span className="italic text-[#A78956]">Building character.</span>
-            </h2>
-
-            <p className="mt-5 leading-7 text-gray-600">
-              Learning should empower students to think independently,
-              act responsibly, and approach the future with optimism.
-            </p>
-          </div>
-
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {values.map((value, index) => {
-              const Icon = value.icon;
-
-              return (
-                <motion.div
-                  key={value.title}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ delay: index * 0.1 }}
-                  className="rounded-2xl border border-[#E8E2D6] bg-white p-8"
-                >
-                  <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-full bg-[#F3EDE1] text-[#A78956]">
-                    <Icon size={25} />
-                  </div>
-
-                  <h3 className="font-serif text-2xl text-[#142C45]">
-                    {value.title}
-                  </h3>
-
-                  <p className="mt-4 text-sm leading-7 text-gray-600">
-                    {value.description}
-                  </p>
-                </motion.div>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
-      {/* Closing CTA */}
-      <section className="bg-[#142C45] px-6 py-20 text-center">
-        <div className="mx-auto max-w-3xl">
-          <h2 className="font-serif text-4xl text-white md:text-5xl">
-            Every great journey
-            <span className="italic text-[#C5A46D]"> starts somewhere.</span>
-          </h2>
-
-          <p className="mx-auto mt-6 max-w-xl leading-7 text-white/65">
-            Discover an educational experience that helps your child
-            find their strengths and imagine what is possible.
-          </p>
-
-          <Link
-            to="/admissions"
-            className="mt-9 inline-flex items-center gap-3 rounded-full bg-[#C5A46D] px-8 py-4 font-semibold text-[#142C45] transition hover:bg-white"
-          >
-            Explore Admissions
-            <ArrowRight size={18} />
-          </Link>
         </div>
       </section>
     </main>

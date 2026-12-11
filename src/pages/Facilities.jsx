@@ -1,4 +1,3 @@
-
 import { Link } from "react-router-dom";
 import {
   ArrowRight,
@@ -8,7 +7,7 @@ import {
   Music,
   ShieldCheck,
   Trophy,
-  Bus
+  Bus,
 } from "lucide-react";
 import { motion } from "framer-motion";
 
@@ -18,7 +17,7 @@ const facilities = [
     title: "Learning Library",
     category: "READ · EXPLORE · DISCOVER",
     description:
-      "A welcoming space where students explore books, discover new perspectives, develop research skills, and nurture a lifelong love of reading.",
+      "A place to slow down, follow an idea, and discover something unexpected. Reading and research help students build knowledge while developing curiosity that reaches beyond the classroom.",
     image:
       "https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1200&q=85",
     icon: BookOpen,
@@ -26,9 +25,9 @@ const facilities = [
   {
     number: "02",
     title: "Science Laboratories",
-    category: "QUESTION · EXPERIMENT · UNDERSTAND",
+    category: "QUESTION · TEST · UNDERSTAND",
     description:
-      "Encouraging scientific curiosity through practical investigation, experimentation, observation, and hands-on discovery.",
+      "Science becomes meaningful when students can investigate it. Practical learning encourages observation, thoughtful questions, experimentation, and a willingness to learn from results.",
     image:
       "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1200&q=85",
     icon: FlaskConical,
@@ -36,9 +35,9 @@ const facilities = [
   {
     number: "03",
     title: "Digital Learning",
-    category: "CREATE · CONNECT · INNOVATE",
+    category: "CREATE · CONNECT · SOLVE",
     description:
-      "Supporting digital literacy and responsible technology use while helping learners explore creative and modern ways to solve problems.",
+      "Technology can open new ways to learn and communicate. Digital literacy helps students explore information, think critically, and approach problems with creativity and responsibility.",
     image:
       "https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=1200&q=85",
     icon: Laptop,
@@ -46,9 +45,9 @@ const facilities = [
   {
     number: "04",
     title: "Sports & Recreation",
-    category: "MOVE · PLAY · GROW",
+    category: "MOVE · PLAY · PARTICIPATE",
     description:
-      "Opportunities to develop teamwork, resilience, healthy habits, confidence, and a spirit of friendly competition.",
+      "Beyond the classroom, sport offers valuable lessons in teamwork, perseverance, discipline, and respect. Every game is an opportunity to take part, improve, and grow.",
     image:
       "https://images.unsplash.com/photo-1526676037777-05a232554f77?auto=format&fit=crop&w=1200&q=85",
     icon: Trophy,
@@ -56,107 +55,98 @@ const facilities = [
   {
     number: "05",
     title: "Arts & Creativity",
-    category: "IMAGINE · EXPRESS · INSPIRE",
+    category: "IMAGINE · EXPRESS · MAKE",
     description:
-      "Spaces and experiences that encourage students to express themselves through music, visual arts, performance, and imagination.",
+      "Music, visual arts, and creative expression give students different ways to communicate ideas, explore their interests, and appreciate the perspectives of others.",
     image:
       "https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1200&q=85",
     icon: Music,
   },
-  
-{
-  number: "06",
-  title: "School Transportation",
-  category: "SAFE · RELIABLE · CONVENIENT",
-  description:
-    "Our school transportation service aims to make daily journeys convenient for students and families, with organized pickup and drop-off arrangements and a focus on student safety.",
-  image:
-    "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=1200&q=85",
-  icon: Bus,
-},
-
+  {
+    number: "06",
+    title: "School Transportation",
+    category: "THE JOURNEY TO SCHOOL",
+    description:
+      "Families can learn about available transportation arrangements, service areas, and pickup and drop-off details by contacting the school directly.",
+    image:
+      "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=1200&q=85",
+    icon: Bus,
+  },
 ];
 
 const FacilitiesPage = () => {
   return (
-    <main className="bg-[#F7F5EF]">
-      {/* Hero */}
-      <section className="px-6 pb-16 pt-24 md:pb-20 md:pt-32">
+    <main className="bg-[#F7F5EF] text-[#142C45]">
+      {/* Editorial introduction */}
+      <section className="px-6 pb-16 pt-24 md:pb-24 md:pt-32">
         <div className="mx-auto max-w-7xl">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#A78956]">
-            Campus & Facilities
-          </p>
-
-          <h1 className="mt-5 max-w-5xl font-serif text-5xl leading-tight text-[#142C45] md:text-7xl">
-            Spaces that inspire.
-            <br />
-            <span className="italic text-[#A78956]">
-              Experiences that stay.
-            </span>
-          </h1>
-
-          <div className="mt-8 flex flex-col justify-between gap-8 md:flex-row md:items-end">
-            <p className="max-w-2xl text-lg leading-8 text-gray-600">
-              A thoughtful learning environment creates room for curiosity,
-              creativity, collaboration, and personal growth—inside and
-              beyond the classroom.
-            </p>
-
-            <Link
-              to="/contact"
-              className="inline-flex shrink-0 items-center gap-3 font-semibold text-[#142C45] transition hover:text-[#A78956]"
-            >
-              Visit Our Campus <ArrowRight size={18} />
-            </Link>
-          </div>
-
-          <div className="relative mt-14 overflow-hidden rounded-3xl">
-            <img
-              src="https://images.unsplash.com/photo-1562774053-Closed?auto=format&fit=crop&w=1800&q=85"
-              onError={(e) => {
-                e.currentTarget.src =
-                  "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1800&q=85";
-              }}
-              alt="School campus architecture"
-              className="h-[350px] w-full object-cover md:h-[550px]"
-            />
-
-            <div className="absolute inset-0 bg-gradient-to-t from-[#142C45]/60 via-transparent to-transparent" />
-
-            <div className="absolute bottom-8 left-8 text-white md:bottom-12 md:left-12">
-              <p className="text-xs uppercase tracking-[0.25em] text-white/75">
-                A place to belong
+          <div className="grid gap-10 md:grid-cols-[1.25fr_0.75fr] md:items-end">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#8A6A35]">
+                Campus & Facilities
               </p>
-              <h2 className="mt-3 font-serif text-3xl md:text-5xl">
-                Designed for discovery.
-              </h2>
+
+              <h1 className="mt-6 max-w-4xl font-serif text-5xl leading-[1.08] tracking-tight md:text-7xl">
+                Learning happens
+                <br />
+                <span className="italic">everywhere.</span>
+              </h1>
+            </div>
+
+            <div className="max-w-lg md:pb-2">
+              <p className="text-lg leading-8 text-[#5D6267]">
+                A school is more than its classrooms. The places students
+                read, experiment, play, and create all contribute to the
+                experience of growing up and learning.
+              </p>
+
+              <Link
+                to="/contact"
+                className="mt-7 inline-flex items-center gap-3 border-b border-[#A78956] pb-2 font-medium transition-colors hover:text-[#8A6A35]"
+              >
+                Ask about a campus visit
+                <ArrowRight size={17} />
+              </Link>
             </div>
           </div>
+
+          <figure className="mt-14 md:mt-20">
+            <img
+              src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1800&q=85"
+              alt="School campus and learning environment"
+              className="h-[300px] w-full object-cover md:h-[560px]"
+            />
+            <figcaption className="mt-3 flex justify-between gap-4 text-xs text-[#77766F]">
+              <span>Spaces for learning, discovery, and everyday school life</span>
+              <span className="hidden md:block">Campus overview</span>
+            </figcaption>
+          </figure>
         </div>
       </section>
 
-      {/* Facility Showcase */}
-      <section className="bg-white px-6 py-24">
+      {/* Facility stories */}
+      <section className="bg-white px-6 py-20 md:py-28">
         <div className="mx-auto max-w-7xl">
-          <div className="mb-16 max-w-2xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#A78956]">
-              Explore Our Spaces
-            </p>
+          <div className="mb-16 grid gap-6 border-b border-[#E5E0D7] pb-8 md:grid-cols-[1fr_1fr] md:items-end">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#8A6A35]">
+                A closer look
+              </p>
+              <h2 className="mt-4 font-serif text-4xl leading-tight md:text-5xl">
+                Room to discover
+                <br />
+                <span className="italic">your own interests.</span>
+              </h2>
+            </div>
 
-            <h2 className="mt-5 font-serif text-4xl leading-tight text-[#142C45] md:text-5xl">
-              Every space has
-              <br />
-              <span className="italic text-[#A78956]">a purpose.</span>
-            </h2>
-
-            <p className="mt-5 leading-7 text-gray-600">
-              From quiet moments of reading to energetic collaboration,
-              each learning environment can become an opportunity to
-              explore, create, and grow.
+            <p className="max-w-xl leading-7 text-[#686B6D] md:justify-self-end">
+              Different spaces support different kinds of learning.
+              Explore the environments and activities that can enrich
+              a student's school experience.
             </p>
           </div>
 
-          <div className="space-y-20">
+          <div>
             {facilities.map((facility, index) => {
               const Icon = facility.icon;
               const reverse = index % 2 !== 0;
@@ -164,47 +154,45 @@ const FacilitiesPage = () => {
               return (
                 <motion.article
                   key={facility.number}
-                  initial={{ opacity: 0, y: 35 }}
+                  initial={{ opacity: 0, y: 18 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, margin: "-80px" }}
-                  transition={{ duration: 0.6 }}
-                  className={`grid items-center gap-10 lg:grid-cols-2 lg:gap-16 ${
+                  viewport={{ once: true, margin: "-60px" }}
+                  transition={{ duration: 0.45 }}
+                  className={`grid gap-8 border-b border-[#E5E0D7] py-12 md:py-16 lg:grid-cols-2 lg:gap-16 ${
                     reverse ? "lg:[&>div:first-child]:order-2" : ""
                   }`}
                 >
-                  <div className="overflow-hidden rounded-3xl">
+                  <div className="overflow-hidden">
                     <img
                       src={facility.image}
                       alt={facility.title}
-                      className="h-[320px] w-full object-cover transition duration-700 hover:scale-105 md:h-[430px]"
+                      loading="lazy"
+                      className="h-[280px] w-full object-cover md:h-[390px]"
                     />
                   </div>
 
-                  <div className="py-4">
-                    <div className="flex items-center justify-between">
-                      <span className="text-sm text-[#A78956]">
-                        {facility.number} / 05
+                  <div className="flex flex-col justify-center">
+                    <div className="flex items-center justify-between border-b border-[#E5E0D7] pb-4">
+                      <span className="font-serif text-lg text-[#8A6A35]">
+                        {facility.number}
+                        <span className="mx-2 text-[#B7B2A8]">/</span>
+                        <span className="text-sm text-[#77766F]">
+                          {String(facilities.length).padStart(2, "0")}
+                        </span>
                       </span>
-
-                      <Icon size={28} className="text-[#A78956]" />
+                      <Icon size={22} strokeWidth={1.5} className="text-[#8A6A35]" />
                     </div>
 
-                    <p className="mt-7 text-[10px] font-semibold tracking-[0.2em] text-gray-500">
+                    <p className="mt-6 text-[10px] font-semibold tracking-[0.18em] text-[#8A6A35]">
                       {facility.category}
                     </p>
 
-                    <h3 className="mt-4 font-serif text-3xl text-[#142C45] md:text-4xl">
+                    <h3 className="mt-3 font-serif text-3xl md:text-4xl">
                       {facility.title}
                     </h3>
 
-                    <p className="mt-6 max-w-lg leading-8 text-gray-600">
+                    <p className="mt-5 max-w-xl leading-8 text-[#686B6D]">
                       {facility.description}
-                    </p>
-
-                    <div className="mt-8 h-px w-full bg-[#E8E2D6]" />
-
-                    <p className="mt-5 text-sm text-gray-500">
-                      Supporting a richer, more engaging learning journey.
                     </p>
                   </div>
                 </motion.article>
@@ -214,66 +202,64 @@ const FacilitiesPage = () => {
         </div>
       </section>
 
-      {/* Safety */}
-      <section className="px-6 py-24">
-        <div className="mx-auto grid max-w-7xl items-center gap-12 rounded-3xl bg-[#EAE6DC] p-8 md:p-14 lg:grid-cols-2">
+      {/* Values */}
+      <section className="px-6 py-20 md:py-28">
+        <div className="mx-auto grid max-w-7xl gap-12 md:grid-cols-[0.8fr_1.2fr] md:items-center">
           <div>
-            <ShieldCheck size={38} className="text-[#A78956]" />
+            <ShieldCheck
+              size={34}
+              strokeWidth={1.4}
+              className="text-[#8A6A35]"
+            />
 
-            <h2 className="mt-6 font-serif text-4xl leading-tight text-[#142C45] md:text-5xl">
-              A welcoming place
+            <p className="mt-7 text-xs font-semibold uppercase tracking-[0.2em] text-[#8A6A35]">
+              The environment matters
+            </p>
+
+            <h2 className="mt-4 font-serif text-4xl leading-tight md:text-5xl">
+              Children learn
               <br />
-              <span className="italic text-[#A78956]">to grow confidently.</span>
+              <span className="italic">best when they belong.</span>
             </h2>
+          </div>
 
-            <p className="mt-6 leading-8 text-gray-600">
-              A positive school environment begins with care, respect,
-              inclusion, and a shared commitment to student wellbeing.
-              We believe every learner deserves to feel valued and
-              supported throughout their educational journey.
+          <div className="border-l border-[#D9D2C5] pl-6 md:pl-10">
+            <p className="max-w-2xl text-lg leading-8 text-[#5D6267]">
+              A welcoming school culture is built through everyday
+              interactions—kindness, respect, listening, and encouragement.
+              We believe each learner should be treated with dignity and
+              given room to develop confidence at their own pace.
             </p>
 
             <Link
               to="/about"
-              className="mt-8 inline-flex items-center gap-3 font-semibold text-[#142C45] transition hover:text-[#A78956]"
+              className="mt-7 inline-flex items-center gap-3 font-medium transition-colors hover:text-[#8A6A35]"
             >
-              Discover Our Values <ArrowRight size={18} />
+              Learn about our values
+              <ArrowRight size={17} />
             </Link>
-          </div>
-
-          <div className="overflow-hidden rounded-2xl">
-            <img
-              src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1200&q=85"
-              alt="Students enjoying a supportive learning environment"
-              className="h-[350px] w-full object-cover md:h-[440px]"
-            />
           </div>
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="bg-[#142C45] px-6 py-20 text-center">
-        <div className="mx-auto max-w-3xl">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#C5A46D]">
-            Come Experience It
-          </p>
-
-          <h2 className="mt-5 font-serif text-4xl text-white md:text-5xl">
-            There's more to
-            <br />
-            <span className="italic text-[#C5A46D]">discover in person.</span>
-          </h2>
-
-          <p className="mt-6 leading-7 text-white/65">
-            Get in touch and learn more about the environment where
-            your child's next chapter could begin.
-          </p>
+      {/* Closing invitation */}
+      <section className="border-t border-[#DED8CC] px-6 py-16 md:py-20">
+        <div className="mx-auto flex max-w-7xl flex-col gap-8 md:flex-row md:items-end md:justify-between">
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#8A6A35]">
+              See it for yourself
+            </p>
+            <h2 className="mt-4 max-w-2xl font-serif text-4xl leading-tight md:text-5xl">
+              Get to know the school beyond the screen.
+            </h2>
+          </div>
 
           <Link
             to="/contact"
-            className="mt-9 inline-flex items-center gap-3 rounded-full bg-[#C5A46D] px-8 py-4 font-semibold text-[#142C45] transition hover:bg-white"
+            className="inline-flex w-fit items-center gap-3 border-b border-[#A78956] pb-2 font-medium transition-colors hover:text-[#8A6A35]"
           >
-            Arrange a Visit <ArrowRight size={18} />
+            Contact the school
+            <ArrowRight size={18} />
           </Link>
         </div>
       </section>

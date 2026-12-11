@@ -11,8 +11,8 @@ const stages = [
     image:
       "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=85",
     description:
-      "Building strong foundations through discovery, creativity, literacy, numeracy, and joyful learning experiences.",
-    outcomes: ["Foundational literacy", "Numeracy skills", "Creative expression"],
+      "The early years are about building confidence, asking questions and finding joy in discovering something new.",
+    outcomes: ["Literacy and numeracy", "Creative expression", "Learning through discovery"],
   },
   {
     number: "02",
@@ -21,8 +21,8 @@ const stages = [
     image:
       "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=1000&q=85",
     description:
-      "Helping learners develop independence, explore new interests, and connect knowledge across different subjects.",
-    outcomes: ["Critical thinking", "Collaborative learning", "Independent study"],
+      "As children grow, they begin to connect ideas, explore interests and take greater ownership of their learning.",
+    outcomes: ["Independent thinking", "Collaborative projects", "Growing responsibility"],
   },
   {
     number: "03",
@@ -31,142 +31,180 @@ const stages = [
     image:
       "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1000&q=85",
     description:
-      "Preparing students for future academic pathways through deeper subject understanding, responsibility, and confidence.",
-    outcomes: ["Subject mastery", "Career exploration", "Future readiness"],
+      "A time to deepen understanding, develop direction and prepare thoughtfully for the choices that lie ahead.",
+    outcomes: ["Subject understanding", "Future pathways", "Confidence and responsibility"],
   },
 ];
 
 const approaches = [
   {
+    number: "01",
     icon: Brain,
-    title: "Critical Thinking",
+    title: "Thinking, not just memorising",
     description:
-      "Students learn to question, analyze, reason, and develop thoughtful solutions.",
+      "Encouraging students to question, analyse and work through unfamiliar problems.",
   },
   {
+    number: "02",
     icon: FlaskConical,
-    title: "Learning by Doing",
+    title: "Learning through experience",
     description:
-      "Experiments, projects, and practical activities bring classroom concepts to life.",
+      "Making room for experiments, projects and practical ways to explore ideas.",
   },
   {
+    number: "03",
     icon: BookOpen,
-    title: "Meaningful Learning",
+    title: "Knowledge with context",
     description:
-      "Lessons connect academic knowledge with real-world experiences and everyday life.",
+      "Helping students connect what they study with the world around them.",
   },
   {
+    number: "04",
     icon: Compass,
-    title: "Personal Growth",
+    title: "Growing as individuals",
     description:
-      "Learners develop confidence, responsibility, resilience, and a sense of purpose.",
+      "Developing confidence, resilience and the ability to make thoughtful decisions.",
   },
 ];
 
 const AcademicsPage = () => {
   return (
-    <main className="bg-[#F7F5EF]">
-      {/* Hero */}
-      <section className="px-6 pb-16 pt-24 md:pb-20 md:pt-32">
-        <div className="mx-auto max-w-7xl">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#A78956]">
-            Academic Excellence
-          </p>
+    <main className="bg-[#F7F5EF] text-[#142C45]">
 
-          <h1 className="mt-5 max-w-5xl font-serif text-5xl leading-tight text-[#142C45] md:text-7xl">
-            Learning that goes
-            <br />
-            <span className="italic text-[#A78956]">beyond the classroom.</span>
-          </h1>
+      {/* Introduction */}
+      <section className="px-5 pb-16 pt-20 sm:px-10 lg:px-16 lg:pb-24 lg:pt-28">
+        <div className="mx-auto max-w-[1440px]">
+          <div className="grid gap-10 lg:grid-cols-12 lg:items-end">
+            <div className="lg:col-span-8">
+              <p className="text-xs uppercase tracking-[0.2em] text-[#806C57]">
+                Academics / The learning journey
+              </p>
 
-          <div className="mt-8 flex flex-col justify-between gap-8 md:flex-row md:items-end">
-            <p className="max-w-2xl text-lg leading-8 text-gray-600">
-              We create meaningful learning experiences that help students
-              develop knowledge, discover their strengths, and prepare
-              confidently for the world ahead.
-            </p>
+              <h1 className="mt-7 max-w-5xl font-serif text-5xl leading-[1.08] tracking-tight sm:text-6xl lg:text-7xl">
+                Learning is not
+                <br className="hidden sm:block" /> just about getting
+                <span className="block text-[#A78956]">the answers.</span>
+              </h1>
+            </div>
 
-            <Link
-              to="/admissions"
-              className="inline-flex shrink-0 items-center gap-3 font-semibold text-[#142C45] transition hover:text-[#A78956]"
-            >
-              Join Our Community <ArrowRight size={18} />
-            </Link>
+            <div className="lg:col-span-4 lg:pb-2">
+              <p className="max-w-lg text-base leading-8 text-[#625D56]">
+                It is about the questions students learn to ask,
+                the connections they begin to make, and the confidence
+                to try something they have never done before.
+              </p>
+
+              <Link
+                to="/admissions"
+                className="mt-7 inline-flex items-center gap-3 border-b border-[#142C45] pb-2 text-sm font-medium transition hover:text-[#8A6A35]"
+              >
+                Admissions and enquiries <ArrowRight size={17} />
+              </Link>
+            </div>
           </div>
 
-          <div className="mt-14 overflow-hidden rounded-3xl">
+          <div className="mt-14 grid gap-3 sm:grid-cols-[1.6fr_1fr] sm:items-stretch">
             <img
               src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1800&q=85"
-              alt="Students learning in a classroom"
-              className="h-[350px] w-full object-cover md:h-[550px]"
+              alt="Students taking part in classroom learning"
+              className="h-[340px] w-full object-cover sm:h-[470px]"
             />
+
+            <div className="flex flex-col justify-between bg-[#EAE4D8] p-7 sm:p-9 lg:p-11">
+              <span className="text-xs uppercase tracking-[0.16em] text-[#806C57]">
+                Our perspective
+              </span>
+
+              <div className="my-8">
+                <p className="font-serif text-3xl leading-snug sm:text-4xl">
+                  A good education should leave room for curiosity.
+                </p>
+
+                <p className="mt-5 text-sm leading-7 text-[#625D56]">
+                  For trying, making mistakes, finding a different way
+                  and discovering what makes learning meaningful.
+                </p>
+              </div>
+
+              <span className="border-t border-[#CFC4B2] pt-4 text-xs text-[#806C57]">
+                Knowledge · Understanding · Growth
+              </span>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Learning Stages */}
-      <section className="bg-white px-6 py-24">
-        <div className="mx-auto max-w-7xl">
-          <div className="mb-14 max-w-2xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#A78956]">
-              Learning Journey
-            </p>
+      {/* Learning stages */}
+      <section className="border-y border-[#E4DDD1] bg-[#FBFAF6] px-5 py-20 sm:px-10 lg:px-16 lg:py-28">
+        <div className="mx-auto max-w-[1440px]">
+          <div className="mb-14 grid gap-6 md:grid-cols-2 md:items-end">
+            <div>
+              <p className="text-xs uppercase tracking-[0.2em] text-[#806C57]">
+                From one stage to the next
+              </p>
 
-            <h2 className="mt-5 font-serif text-4xl text-[#142C45] md:text-5xl">
-              Every stage.
-              <br />
-              <span className="italic text-[#A78956]">A new possibility.</span>
-            </h2>
+              <h2 className="mt-5 max-w-xl font-serif text-4xl leading-tight sm:text-5xl">
+                Growing into
+                <span className="italic text-[#A78956]"> new possibilities.</span>
+              </h2>
+            </div>
 
-            <p className="mt-5 leading-7 text-gray-600">
-              Our learning journey supports children as they grow,
-              discover new abilities, and develop the skills to take
-              their next steps with confidence.
+            <p className="max-w-lg leading-7 text-[#625D56] md:justify-self-end">
+              Each stage brings its own questions, challenges and
+              discoveries. Learning should evolve as the learner does.
             </p>
           </div>
 
-          <div className="grid gap-8 md:grid-cols-3">
+          <div className="divide-y divide-[#DED6C9] border-t border-[#DED6C9]">
             {stages.map((stage, index) => (
               <motion.article
                 key={stage.number}
-                initial={{ opacity: 0, y: 25 }}
+                initial={{ opacity: 0, y: 18 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.12 }}
-                className="group overflow-hidden rounded-2xl border border-[#E8E2D6] bg-[#F7F5EF]"
+                viewport={{ once: true, amount: 0.15 }}
+                transition={{ duration: 0.5, delay: index * 0.08 }}
+                className="grid gap-6 py-9 sm:grid-cols-[70px_1fr] lg:grid-cols-[90px_1.1fr_1fr] lg:gap-12 lg:py-12"
               >
-                <div className="relative overflow-hidden">
+                <span className="font-serif text-2xl text-[#A78956]">
+                  {stage.number}
+                </span>
+
+                <div className="grid gap-6 sm:grid-cols-[minmax(0,1fr)_180px] sm:items-start lg:grid-cols-1">
+                  <div>
+                    <p className="text-xs uppercase tracking-[0.15em] text-[#806C57]">
+                      {stage.grades}
+                    </p>
+
+                    <h3 className="mt-3 font-serif text-3xl sm:text-4xl">
+                      {stage.title}
+                    </h3>
+
+                    <p className="mt-4 max-w-xl leading-7 text-[#625D56]">
+                      {stage.description}
+                    </p>
+                  </div>
+
                   <img
                     src={stage.image}
-                    alt={stage.title}
-                    className="h-64 w-full object-cover transition duration-700 group-hover:scale-105"
+                    alt={`${stage.title} learning environment`}
+                    className="h-36 w-full object-cover sm:h-32 lg:hidden"
                   />
-
-                  <span className="absolute left-5 top-5 rounded-full bg-white px-4 py-2 text-xs font-semibold text-[#142C45]">
-                    {stage.grades}
-                  </span>
                 </div>
 
-                <div className="p-7">
-                  <span className="text-sm text-[#A78956]">
-                    Journey {stage.number}
-                  </span>
+                <div className="lg:pl-5">
+                  <img
+                    src={stage.image}
+                    alt={`${stage.title} learning environment`}
+                    className="hidden h-44 w-full object-cover lg:block"
+                  />
 
-                  <h3 className="mt-2 font-serif text-2xl text-[#142C45]">
-                    {stage.title}
-                  </h3>
-
-                  <p className="mt-4 text-sm leading-7 text-gray-600">
-                    {stage.description}
-                  </p>
-
-                  <ul className="mt-6 space-y-3 border-t border-[#E8E2D6] pt-6">
+                  <ul className="mt-4 space-y-2">
                     {stage.outcomes.map((outcome) => (
                       <li
                         key={outcome}
-                        className="flex items-center gap-3 text-sm text-[#142C45]"
+                        className="flex items-start gap-3 text-sm leading-6 text-[#625D56]"
                       >
-                        <span className="h-1.5 w-1.5 rounded-full bg-[#C5A46D]" />
+                        <span className="mt-2 h-1 w-1 shrink-0 bg-[#A78956]" />
                         {outcome}
                       </li>
                     ))}
@@ -178,89 +216,98 @@ const AcademicsPage = () => {
         </div>
       </section>
 
-      {/* Learning Philosophy */}
-      <section className="px-6 py-24">
-        <div className="mx-auto grid max-w-7xl items-center gap-16 lg:grid-cols-2">
-          <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#A78956]">
-              How We Learn
+      {/* Educational approach */}
+      <section className="px-5 py-20 sm:px-10 lg:px-16 lg:py-28">
+        <div className="mx-auto grid max-w-[1440px] gap-14 lg:grid-cols-12">
+          <div className="lg:col-span-4">
+            <p className="text-xs uppercase tracking-[0.2em] text-[#806C57]">
+              Beyond the lesson
             </p>
 
-            <h2 className="mt-5 font-serif text-4xl leading-tight text-[#142C45] md:text-5xl">
-              Education designed
-              <span className="italic text-[#A78956]"> for real life.</span>
+            <h2 className="mt-5 font-serif text-4xl leading-tight sm:text-5xl">
+              What matters
+              <span className="block italic text-[#A78956]">
+                in the way we learn.
+              </span>
             </h2>
 
-            <p className="mt-6 leading-8 text-gray-600">
-              Meaningful education is more than memorizing information.
-              It is about learning to think, communicate, collaborate,
-              and apply knowledge in new situations.
-            </p>
-
-            <p className="mt-5 leading-8 text-gray-600">
-              Our approach aims to make learning engaging, relevant,
-              and supportive of each student's development.
+            <p className="mt-6 max-w-md leading-8 text-[#625D56]">
+              Learning has lasting value when students understand
+              ideas, know how to use them and become comfortable
+              thinking for themselves.
             </p>
 
             <Link
               to="/facilities"
-              className="mt-8 inline-flex items-center gap-3 font-semibold text-[#142C45] hover:text-[#A78956]"
+              className="mt-8 inline-flex items-center gap-3 border-b border-[#142C45] pb-2 text-sm font-medium hover:text-[#8A6A35]"
             >
-              Explore Learning Spaces <ArrowRight size={18} />
+              Explore learning spaces <ArrowRight size={17} />
             </Link>
           </div>
 
-          <div className="grid gap-5 sm:grid-cols-2">
+          <div className="lg:col-span-7 lg:col-start-6">
             {approaches.map((item, index) => {
               const Icon = item.icon;
 
               return (
-                <motion.div
-                  key={item.title}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
+                <motion.article
+                  key={item.number}
+                  initial={{ opacity: 0, x: 12 }}
+                  whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
-                  transition={{ delay: index * 0.1 }}
-                  className="rounded-2xl bg-white p-7"
+                  transition={{ duration: 0.45, delay: index * 0.08 }}
+                  className="grid grid-cols-[42px_1fr] gap-4 border-t border-[#DED6C9] py-7 sm:grid-cols-[55px_1fr] sm:gap-6"
                 >
-                  <Icon size={28} className="text-[#A78956]" />
+                  <span className="pt-1 text-xs text-[#A78956]">
+                    {item.number}
+                  </span>
 
-                  <h3 className="mt-5 font-serif text-xl text-[#142C45]">
-                    {item.title}
-                  </h3>
+                  <div>
+                    <div className="flex items-center gap-3">
+                      <Icon size={19} strokeWidth={1.5} className="text-[#806C57]" />
 
-                  <p className="mt-3 text-sm leading-7 text-gray-600">
-                    {item.description}
-                  </p>
-                </motion.div>
+                      <h3 className="font-serif text-xl sm:text-2xl">
+                        {item.title}
+                      </h3>
+                    </div>
+
+                    <p className="mt-3 max-w-xl text-sm leading-7 text-[#625D56]">
+                      {item.description}
+                    </p>
+                  </div>
+                </motion.article>
               );
             })}
           </div>
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="bg-[#142C45] px-6 py-20 text-center">
-        <div className="mx-auto max-w-3xl">
-          <h2 className="font-serif text-4xl text-white md:text-5xl">
-            Discover what learning
-            <span className="italic text-[#C5A46D]"> can become.</span>
-          </h2>
+      {/* Closing */}
+      <section className="border-t border-[#DED6C9] bg-[#EAE4D8] px-5 py-16 sm:px-10 lg:px-16 lg:py-20">
+        <div className="mx-auto flex max-w-[1440px] flex-col gap-8 md:flex-row md:items-end md:justify-between">
+          <div>
+            <p className="text-xs uppercase tracking-[0.2em] text-[#806C57]">
+              The next chapter
+            </p>
 
-          <p className="mt-6 leading-7 text-white/65">
-            Take the next step toward an inspiring educational journey
-            for your child.
-          </p>
+            <h2 className="mt-5 max-w-2xl font-serif text-3xl leading-snug sm:text-4xl lg:text-5xl">
+              Every child's journey is different.
+              <span className="block text-[#8A6A35]">
+                Let's talk about yours.
+              </span>
+            </h2>
+          </div>
 
           <Link
             to="/admissions"
-            className="mt-9 inline-flex items-center gap-3 rounded-full bg-[#C5A46D] px-8 py-4 font-semibold text-[#142C45] transition hover:bg-white"
+            className="inline-flex shrink-0 items-center gap-3 border-b border-[#142C45] pb-3 text-sm font-medium hover:text-[#8A6A35]"
           >
-            Explore Admissions <ArrowRight size={18} />
+            Talk to our admissions team <ArrowRight size={17} />
           </Link>
         </div>
       </section>
     </main>
   );
 };
+
 export default AcademicsPage;
